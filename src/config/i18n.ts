@@ -262,11 +262,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
         'Ушбу ҳавола оммавий тарзда очиқ эмас.',
       backToTop: 'Юқорига қайтиш',
       channelLabels: {
-        email: 'Электрон почта',
+        email: 'X',
         github: 'GitHub',
         linkedin: 'LinkedIn',
         telegram: 'Telegram',
-        other: 'Веб-сайт / X',
+        other: 'Instagram',
       },
     },
     webglFallback: {
@@ -420,11 +420,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
         'Bul silteme házirshe ashıq emes.',
       backToTop: 'Joqarıǵa qaytıw',
       channelLabels: {
-        email: 'Elektron pochta',
+        email: 'X',
         github: 'GitHub',
         linkedin: 'LinkedIn',
         telegram: 'Telegram',
-        other: 'Veb-sayt / X',
+        other: 'Instagram',
       },
     },
     webglFallback: {
@@ -578,11 +578,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
         'This link is not publicly listed.',
       backToTop: 'Back to top',
       channelLabels: {
-        email: 'Email',
+        email: 'X',
         github: 'GitHub',
         linkedin: 'LinkedIn',
         telegram: 'Telegram',
-        other: 'Website / X',
+        other: 'Instagram',
       },
     },
     webglFallback: {
@@ -736,11 +736,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
         'Эта ссылка не размещена в открытом доступе.',
       backToTop: 'Наверх',
       channelLabels: {
-        email: 'Почта',
+        email: 'X',
         github: 'GitHub',
         linkedin: 'LinkedIn',
         telegram: 'Telegram',
-        other: 'Сайт / X',
+        other: 'Instagram',
       },
     },
     webglFallback: {
@@ -894,11 +894,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
         'Bu bağlantı herkese açık olarak listelenmemektedir.',
       backToTop: 'Başa dön',
       channelLabels: {
-        email: 'E-posta',
+        email: 'X',
         github: 'GitHub',
         linkedin: 'LinkedIn',
         telegram: 'Telegram',
-        other: 'Web / X',
+        other: 'Instagram',
       },
     },
     webglFallback: {
@@ -1052,11 +1052,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
         'このリンクは現在公開されていません。',
       backToTop: '先頭へ戻る',
       channelLabels: {
-        email: 'メール',
+        email: 'X',
         github: 'GitHub',
         linkedin: 'LinkedIn',
         telegram: 'Telegram',
-        other: 'Web / X',
+        other: 'Instagram',
       },
     },
     webglFallback: {
@@ -1210,11 +1210,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
         'این پیوند به‌صورت عمومی درج نشده است.',
       backToTop: 'بازگشت به بالا',
       channelLabels: {
-        email: 'ایمیل',
+        email: 'X',
         github: 'GitHub',
         linkedin: 'LinkedIn',
         telegram: 'Telegram',
-        other: 'وب‌سایت / X',
+        other: 'Instagram',
       },
     },
     webglFallback: {

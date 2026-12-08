@@ -17,11 +17,9 @@ export interface NavOpticalPayload {
 
 interface NavigationProps {
   activeNav: NavTarget;
-  soundOn: boolean;
   isLoaded?: boolean;
   hairlineProgressRef: React.RefObject<HTMLDivElement | null>;
   onNavigate: (target: NavTarget) => void;
-  onToggleSound: () => void;
   onNavOpticalChange?: (payload: NavOpticalPayload) => void;
 }
 
@@ -29,11 +27,9 @@ const NAV_KEYS: readonly NavTarget[] = ['hero', 'projects', 'about', 'contact'];
 
 export function Navigation({
   activeNav,
-  soundOn,
   isLoaded = true,
   hairlineProgressRef,
   onNavigate,
-  onToggleSound,
   onNavOpticalChange,
 }: NavigationProps) {
   const { language, setLanguage, t } = useLanguage();
@@ -359,19 +355,7 @@ export function Navigation({
         </div>
       </header>
 
-      <button
-        type="button"
-        className={`sound-btn${soundOn ? ' is-playing' : ''}`}
-        id="sound-btn"
-        aria-pressed={soundOn}
-        aria-label={soundOn ? t.soundMuteAria : t.soundEnableAria}
-        onClick={onToggleSound}
-      >
-        <span className="sound-bar" />
-        <span className="sound-bar" />
-        <span className="sound-bar" />
-        <span className="sound-bar" />
-      </button>
+
 
       <div
         ref={menuPanelRef}

@@ -15,7 +15,6 @@ import { WebGLErrorFallback } from './components/WebGLErrorFallback';
 import type { PortfolioProject } from './config/portfolio';
 import { useLanguage } from './context/LanguageContext';
 import { useSmoothScroll } from './hooks/useSmoothScroll';
-import { useWindAudio } from './hooks/useWindAudio';
 import { MigrationEngine } from './three/MigrationEngine';
 import type { NavTarget } from './types/migration';
 import { getPrefersReducedMotion } from './utils/device';
@@ -42,11 +41,7 @@ export default function App() {
   const sectionsRef = useRef<(HTMLElement | null)[]>([]);
   const engineRef = useRef<MigrationEngine | null>(null);
 
-  const { soundOn, setSound, toggleSound, modulateByVelocity } = useWindAudio();
   const { scrollToNav } = useSmoothScroll(sectionsRef);
-
-  const modulateRef = useRef(modulateByVelocity);
-  modulateRef.current = modulateByVelocity;
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -69,7 +64,6 @@ export default function App() {
         onLoadProgress: (pct) => setLoadProgress(pct),
         onLoadComplete: () => setIsLoaded(true),
         onActiveSectionChange: (idx) => setActiveSectionIdx(idx),
-        onScrollVelocity: (absVel) => modulateRef.current(absVel),
         onWebGLError: (reason) => {
           setIsLoaded(true);
           setWebglError(reason);
@@ -168,30 +162,6 @@ export default function App() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Keyboard shortcut: 'M' toggles ambient audio outside input fields
-  useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (
-        e.target instanceof HTMLInputElement ||
-        e.target instanceof HTMLTextAreaElement ||
-        e.target instanceof HTMLSelectElement
-      ) {
-        return;
-      }
-      if (e.key === 'm' || e.key === 'M') {
-        toggleSound();
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [toggleSound]);
-
-  const handleEnableAudio = useCallback(() => {
-    if (!soundOn) {
-      setSound(true);
-    }
-  }, [soundOn, setSound]);
-
   const handleMoodChange = useCallback((hex: string) => {
     engineRef.current?.setProjectMood(hex);
   }, []);
@@ -222,7 +192,6 @@ export default function App() {
       <Loader
         progress={loadProgress}
         loaded={isLoaded}
-        onEnableAudio={handleEnableAudio}
       />
 
       <canvas id="gl-canvas" ref={canvasRef} aria-hidden="true" />
@@ -238,11 +207,9 @@ export default function App() {
 
       <Navigation
         activeNav={activeNav}
-        soundOn={soundOn}
         isLoaded={isLoaded}
         hairlineProgressRef={hairlineProgressRef}
         onNavigate={scrollToNav}
-        onToggleSound={toggleSound}
         onNavOpticalChange={handleNavOpticalChange}
       />
 

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowUp, ArrowUpRight, Check, Copy, Mail } from 'lucide-react';
+import { ArrowUp, ArrowUpRight } from 'lucide-react';
 import { HERO_PROFILE, PORTFOLIO_CONTACT, type ContactChannel } from '../config/portfolio';
 import { useLanguage } from '../context/LanguageContext';
 import { getPrefersReducedMotion } from '../utils/device';
@@ -18,18 +18,6 @@ interface ContactSectionProps {
 export function ContactSection({ sectionRef, onBackToTop }: ContactSectionProps) {
   const { t, language } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
-  const [copied, setCopied] = useState(false);
-  const [noticeChannelId, setNoticeChannelId] = useState<ContactChannel | null>(null);
-  const [emailFallbackShown, setEmailFallbackShown] = useState(false);
-
-  const displayEmail = PORTFOLIO_CONTACT.realEmail ?? PORTFOLIO_CONTACT.placeholderEmail;
-
-  // Clear ephemeral notices on language switch so stale copy does not linger
-  useEffect(() => {
-    setNoticeChannelId(null);
-    setEmailFallbackShown(false);
-  }, [language]);
-
   useEffect(() => {
     const root = containerRef.current;
     if (!root) return;
@@ -96,21 +84,6 @@ export function ContactSection({ sectionRef, onBackToTop }: ContactSectionProps)
     return () => ctx.revert();
   }, []);
 
-  const handleCopyEmail = async () => {
-    try {
-      await navigator.clipboard.writeText(displayEmail);
-      setCopied(true);
-      setEmailFallbackShown(false);
-      window.setTimeout(() => setCopied(false), 2400);
-    } catch {
-      setEmailFallbackShown(true);
-    }
-  };
-
-  const handlePlaceholderChannel = (channel: ContactChannel) => {
-    setNoticeChannelId(channel);
-    setEmailFallbackShown(false);
-  };
 
   return (
     <section
@@ -139,65 +112,7 @@ export function ContactSection({ sectionRef, onBackToTop }: ContactSectionProps)
             />
           </h2>
           <p className="contact-subtext">{t.contact.subtext}</p>
-
-          <div className="contact-primary-actions">
-            {PORTFOLIO_CONTACT.realEmail ? (
-              <a
-                href={`mailto:${PORTFOLIO_CONTACT.realEmail}`}
-                className="text-action text-action--primary"
-                onClick={(e) => triggerElementWaterRipple(e, 0.96)}
-              >
-                <Mail size={15} className="text-action-icon" aria-hidden="true" />
-                <span>{PORTFOLIO_CONTACT.realEmail}</span>
-              </a>
-            ) : (
-              <button
-                type="button"
-                className="text-action text-action--primary"
-                onClick={(e) => {
-                  triggerElementWaterRipple(e, 0.96);
-                  void handleCopyEmail();
-                }}
-              >
-                <Mail size={15} className="text-action-icon" aria-hidden="true" />
-                <span>{displayEmail}</span>
-              </button>
-            )}
-
-            <button
-              type="button"
-              className={`text-action text-action--secondary${copied ? ' is-copied' : ''}`}
-              onClick={(e) => {
-                triggerElementWaterRipple(e, 0.88);
-                void handleCopyEmail();
-              }}
-            >
-              {copied ? (
-                <>
-                  <Check size={15} className="text-action-icon" aria-hidden="true" />
-                  <span>{t.contact.copied}</span>
-                </>
-              ) : (
-                <>
-                  <Copy size={15} className="text-action-icon" aria-hidden="true" />
-                  <span>{t.contact.copyEmail}</span>
-                </>
-              )}
-            </button>
-          </div>
-
-          {emailFallbackShown && (
-            <p className="contact-notice" role="status">
-              {t.contact.emailNoticePrefix} {displayEmail}
-            </p>
-          )}
-
-          {noticeChannelId && (
-            <p className="contact-notice" role="status">
-              {t.contact.channelLabels[noticeChannelId.id]} ({noticeChannelId.handle}) —{' '}
-              {t.contact.channelPrivateNotice}
-            </p>
-          )}
+        </div>
         </div>
 
         <div className="contact-channels contact-reveal">

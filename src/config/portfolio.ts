@@ -496,34 +496,33 @@ export const PORTFOLIO_CONTACT: {
   realEmail: string | null;
   channels: readonly ContactChannel[];
 } = {
-  placeholderEmail: 'hello@your-domain.example',
-  /** Set a real email (e.g. 'name@domain.com') to activate live mailto links. */
+  placeholderEmail: '',
   realEmail: null,
   channels: [
     {
-      id: 'email',
-      handle: '[your-email@domain.com]',
-      url: null,
+      id: 'telegram',
+      handle: 't.me/iRakhmanaliyev',
+      url: 'https://t.me/iRakhmanaliyev',
     },
     {
       id: 'github',
-      handle: 'github.com/[username]',
-      url: null,
-    },
-    {
-      id: 'linkedin',
-      handle: 'linkedin.com/in/[handle]',
-      url: null,
-    },
-    {
-      id: 'telegram',
-      handle: 't.me/[handle]',
-      url: null,
+      handle: 'github.com/Muhammadyor029',
+      url: 'https://github.com/Muhammadyor029',
     },
     {
       id: 'other',
-      handle: '@[social-handle]',
-      url: null,
+      handle: 'instagram.com/wirakhq',
+      url: 'https://instagram.com/wirakhq?igsh=cTBoamZ3Mmo0Mmhy&utm_source=qr',
+    },
+    {
+      id: 'linkedin',
+      handle: 'linkedin.com/in/irakhmanaliyev',
+      url: 'https://www.linkedin.com/feed/',
+    },
+    {
+      id: 'email',
+      handle: 'x.com/wirakhq',
+      url: 'https://x.com/wirakhq',
     },
   ],
 };

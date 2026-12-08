@@ -5,10 +5,9 @@ import { useLanguage } from '../context/LanguageContext';
 interface LoaderProps {
   progress: number;
   loaded: boolean;
-  onEnableAudio: () => void;
 }
 
-export function Loader({ progress, loaded, onEnableAudio }: LoaderProps) {
+export function Loader({ progress, loaded }: LoaderProps) {
   const { t } = useLanguage();
   const loaderRef = useRef<HTMLDivElement>(null);
   const ringRef = useRef<HTMLDivElement>(null);
@@ -39,7 +38,6 @@ export function Loader({ progress, loaded, onEnableAudio }: LoaderProps) {
       id="loader"
       role="status"
       aria-label={t.loaderAria}
-      onClick={onEnableAudio}
     >
       <div className="loader-ring" ref={ringRef} id="loader-ring">
         <svg viewBox="0 0 100 100" aria-hidden="true">
@@ -66,7 +64,6 @@ export function Loader({ progress, loaded, onEnableAudio }: LoaderProps) {
           {Math.round(clamped)}%
         </div>
       </div>
-      <div className="loader-audio-hint">{t.loaderAudioHint}</div>
     </div>
   );
 }
