@@ -64,6 +64,7 @@ export default function App() {
         onLoadProgress: (pct) => setLoadProgress(pct),
         onLoadComplete: () => setIsLoaded(true),
         onActiveSectionChange: (idx) => setActiveSectionIdx(idx),
+        onScrollVelocity: () => {},
         onWebGLError: (reason) => {
           setIsLoaded(true);
           setWebglError(reason);

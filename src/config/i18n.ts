@@ -19,16 +19,11 @@ export const LANGUAGE_STORAGE_KEY = 'rakhmanaliyev_portfolio_lang';
 
 export interface SiteTranslations {
   metaTitle: string;
-  loaderAria: string;
-  loaderAudioHint: string;
-  navAria: string;
+  loaderAria: string;  navAria: string;
   menuAria: string;
   openMenuAria: string;
   closeMenuAria: string;
-  returnToTopAria: string;
-  soundEnableAria: string;
-  soundMuteAria: string;
-  languageSelectorAria: string;
+  returnToTopAria: string;  languageSelectorAria: string;
   nav: {
     hero: string;
     projects: string;
@@ -117,16 +112,11 @@ export interface SiteTranslations {
 export const TRANSLATIONS: Record<Language, SiteTranslations> = {
   uz: {
     metaTitle: 'RAKHMANALIYEV PORTFOLIO — Рақамли лойиҳалар архиви',
-    loaderAria: 'RAKHMANALIYEV PORTFOLIO юкланмоқда',
-    loaderAudioHint: 'Фон овозини ёқиш учун босинг',
-    navAria: 'Асосий навигация',
+    loaderAria: 'RAKHMANALIYEV PORTFOLIO юкланмоқда',    navAria: 'Асосий навигация',
     menuAria: 'Навигация менюси',
     openMenuAria: 'Навигация менюсини очиш',
     closeMenuAria: 'Навигация менюсини ёпиш',
-    returnToTopAria: 'Бош саҳифага қайтиш',
-    soundEnableAria: 'Фон шамол товушини ёқиш',
-    soundMuteAria: 'Фон шамол товушини ўчириш',
-    languageSelectorAria: 'Тилни танлаш',
+    returnToTopAria: 'Бош саҳифага қайтиш',    languageSelectorAria: 'Тилни танлаш',
     nav: {
       hero: 'Умумий кўриниш',
       projects: 'Лойиҳалар',
@@ -275,16 +265,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
   },
   kaa: {
     metaTitle: 'RAKHMANALIYEV PORTFOLIO — Cifrlı joybarlar arxivi',
-    loaderAria: 'RAKHMANALIYEV PORTFOLIO júklenbekte',
-    loaderAudioHint: 'Fon dawısın qosıw ushın basıń',
-    navAria: 'Tiykarǵı navigaciya',
+    loaderAria: 'RAKHMANALIYEV PORTFOLIO júklenbekte',    navAria: 'Tiykarǵı navigaciya',
     menuAria: 'Navigaciya menyusı',
     openMenuAria: 'Navigaciya menyusın ashıw',
     closeMenuAria: 'Navigaciya menyusın jabıw',
-    returnToTopAria: 'Bas betke qaytıw',
-    soundEnableAria: 'Fon samal dawısın qosıw',
-    soundMuteAria: 'Fon samal dawısın óshiriw',
-    languageSelectorAria: 'Tildi tańlaw',
+    returnToTopAria: 'Bas betke qaytıw',    languageSelectorAria: 'Tildi tańlaw',
     nav: {
       hero: 'Bas bet',
       projects: 'Joybarlar',
@@ -433,16 +418,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
   },
   en: {
     metaTitle: 'RAKHMANALIYEV PORTFOLIO — Digital Project Archive',
-    loaderAria: 'Loading RAKHMANALIYEV PORTFOLIO',
-    loaderAudioHint: 'Click anywhere to enable ambient audio',
-    navAria: 'Primary Navigation',
+    loaderAria: 'Loading RAKHMANALIYEV PORTFOLIO',    navAria: 'Primary Navigation',
     menuAria: 'Navigation Menu',
     openMenuAria: 'Open navigation menu',
     closeMenuAria: 'Close navigation menu',
-    returnToTopAria: 'Return to top',
-    soundEnableAria: 'Enable ambient wind audio',
-    soundMuteAria: 'Mute ambient wind audio',
-    languageSelectorAria: 'Select language',
+    returnToTopAria: 'Return to top',    languageSelectorAria: 'Select language',
     nav: {
       hero: 'Overview',
       projects: 'Projects',
@@ -591,16 +571,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
   },
   ru: {
     metaTitle: 'RAKHMANALIYEV PORTFOLIO — Архив цифровых проектов',
-    loaderAria: 'Загрузка RAKHMANALIYEV PORTFOLIO',
-    loaderAudioHint: 'Нажмите в любом месте для включения звука',
-    navAria: 'Основная навигация',
+    loaderAria: 'Загрузка RAKHMANALIYEV PORTFOLIO',    navAria: 'Основная навигация',
     menuAria: 'Меню навигации',
     openMenuAria: 'Открыть меню навигации',
     closeMenuAria: 'Закрыть меню навигации',
-    returnToTopAria: 'Вернуться наверх',
-    soundEnableAria: 'Включить фоновый звук ветра',
-    soundMuteAria: 'Выключить фоновый звук ветра',
-    languageSelectorAria: 'Выбор языка',
+    returnToTopAria: 'Вернуться наверх',    languageSelectorAria: 'Выбор языка',
     nav: {
       hero: 'Обзор',
       projects: 'Проекты',
@@ -749,16 +724,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
   },
   tr: {
     metaTitle: 'RAKHMANALIYEV PORTFOLIO — Dijital Proje Arşivi',
-    loaderAria: 'RAKHMANALIYEV PORTFOLIO yükleniyor',
-    loaderAudioHint: 'Ortam sesini açmak için tıklayın',
-    navAria: 'Ana Navigasyon',
+    loaderAria: 'RAKHMANALIYEV PORTFOLIO yükleniyor',    navAria: 'Ana Navigasyon',
     menuAria: 'Navigasyon Menüsü',
     openMenuAria: 'Navigasyon menüsünü aç',
     closeMenuAria: 'Navigasyon menüsünü kapat',
-    returnToTopAria: 'Başa dön',
-    soundEnableAria: 'Ortam rüzgar sesini aç',
-    soundMuteAria: 'Ortam rüzgar sesini kapat',
-    languageSelectorAria: 'Dil seçin',
+    returnToTopAria: 'Başa dön',    languageSelectorAria: 'Dil seçin',
     nav: {
       hero: 'Genel Bakış',
       projects: 'Projeler',
@@ -907,16 +877,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
   },
   ja: {
     metaTitle: 'RAKHMANALIYEV PORTFOLIO — デジタルプロジェクト・アーカイブ',
-    loaderAria: 'RAKHMANALIYEV PORTFOLIO を読み込み中',
-    loaderAudioHint: 'クリックして環境音を有効にします',
-    navAria: 'メインナビゲーション',
+    loaderAria: 'RAKHMANALIYEV PORTFOLIO を読み込み中',    navAria: 'メインナビゲーション',
     menuAria: 'ナビゲーションメニュー',
     openMenuAria: 'ナビゲーションメニューを開く',
     closeMenuAria: 'ナビゲーションメニューを閉じる',
-    returnToTopAria: 'トップへ戻る',
-    soundEnableAria: '環境音をオンにする',
-    soundMuteAria: '環境音をオフにする',
-    languageSelectorAria: '言語を選択',
+    returnToTopAria: 'トップへ戻る',    languageSelectorAria: '言語を選択',
     nav: {
       hero: '概要',
       projects: 'プロジェクト',
@@ -1065,16 +1030,11 @@ export const TRANSLATIONS: Record<Language, SiteTranslations> = {
   },
   fa: {
     metaTitle: 'RAKHMANALIYEV PORTFOLIO — آرشیو پروژه‌های دیجیتال',
-    loaderAria: 'در حال بارگذاری RAKHMANALIYEV PORTFOLIO',
-    loaderAudioHint: 'برای فعال‌سازی صدای محیط کلیک کنید',
-    navAria: 'ناوبری اصلی',
+    loaderAria: 'در حال بارگذاری RAKHMANALIYEV PORTFOLIO',    navAria: 'ناوبری اصلی',
     menuAria: 'منوی ناوبری',
     openMenuAria: 'باز کردن منوی ناوبری',
     closeMenuAria: 'بستن منوی ناوبری',
-    returnToTopAria: 'بازگشت به بالا',
-    soundEnableAria: 'فعال کردن صدای باد محیط',
-    soundMuteAria: 'بی‌صدا کردن صدای باد محیط',
-    languageSelectorAria: 'انتخاب زبان',
+    returnToTopAria: 'بازگشت به بالا',    languageSelectorAria: 'انتخاب زبان',
     nav: {
       hero: 'نمای کلی',
       projects: 'پروژه‌ها',

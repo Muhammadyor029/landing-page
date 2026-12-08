@@ -113,7 +113,6 @@ export function ContactSection({ sectionRef, onBackToTop }: ContactSectionProps)
           </h2>
           <p className="contact-subtext">{t.contact.subtext}</p>
         </div>
-        </div>
 
         <div className="contact-channels contact-reveal">
           {PORTFOLIO_CONTACT.channels.map((ch) => {
@@ -136,21 +135,7 @@ export function ContactSection({ sectionRef, onBackToTop }: ContactSectionProps)
               );
             }
 
-            return (
-              <button
-                key={ch.id}
-                type="button"
-                className="channel-row"
-                onClick={(e) => {
-                  triggerElementWaterRipple(e, 0.88);
-                  handlePlaceholderChannel(ch);
-                }}
-              >
-                <span className="channel-label">{label}</span>
-                <span className="channel-handle">{ch.handle}</span>
-                <ArrowUpRight size={16} className="channel-icon" aria-hidden="true" />
-              </button>
-            );
+            return null;
           })}
         </div>
 
