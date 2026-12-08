@@ -1,0 +1,6 @@
+{
+  "name": "Northline — Developer Portfolio",
+  "description": "Cinematic personal developer portfolio featuring WebGL atmospheric environments, interactive project case studies, skills, and contact channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
